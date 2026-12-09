@@ -1,20 +1,20 @@
 {
-  "name": "spin",
-  "package": "spin",
-  "version": "1.0.0",
-  "title": "مكتبة spin — مكتبة spin للغة APL للغة APL",
-  "description": "مكتبة spin للغة APL. كلمات عربية للغة APL تلف حزمة spin.",
-  "entry": "spin_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "spin"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "spin"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-spin"
+ "name": "spin",
+ "package": "spin",
+ "version": "1.0.0",
+ "title": "مكتبة spin للغة APL",
+ "description": "مكتبة spin للغة APL. كلمات عربية للغة APL تلف حزمة spin.",
+ "entry": "spin_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "spin"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "spin"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-spin"
 }
